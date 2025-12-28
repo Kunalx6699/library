@@ -1,0 +1,175 @@
+title,author,isbn,category,publisher,total_quantity,available_quantity
+A Tale of Two Cities,Charles Dickens,9789999900001,Historical fiction,Dataset Import,3,3
+The Little Prince (Le Petit Prince),Antoine de Saint-Exupéry,9789999900002,Novella,Dataset Import,3,3
+Harry Potter and the Philosopher's Stone,J. K. Rowling,9789999900003,Fantasy,Dataset Import,3,3
+And Then There Were None,Agatha Christie,9789999900004,Mystery,Dataset Import,3,3
+Dream of the Red Chamber (紅樓夢),Cao Xueqin,9789999900005,Family saga,Dataset Import,3,3
+The Hobbit,J. R. R. Tolkien,9789999900006,Fantasy,Dataset Import,3,3
+"The Lion, the Witch and the Wardrobe",C. S. Lewis,9789999900007,"Fantasy, Children's fiction",Dataset Import,3,3
+She: A History of Adventure,H. Rider Haggard,9789999900008,Adventure,Dataset Import,3,3
+Vardi Wala Gunda (वर्दी वाला गुंडा),Ved Prakash Sharma,9789999900009,Detective,Dataset Import,3,3
+The Da Vinci Code,Dan Brown,9789999900010,Mystery thriller,Dataset Import,3,3
+Harry Potter and the Chamber of Secrets,J. K. Rowling,9789999900011,Fantasy,Dataset Import,3,3
+Harry Potter and the Prisoner of Azkaban,J. K. Rowling,9789999900012,Fantasy,Dataset Import,3,3
+Harry Potter and the Goblet of Fire,J. K. Rowling,9789999900013,Fantasy,Dataset Import,3,3
+Harry Potter and the Order of the Phoenix,J. K. Rowling,9789999900014,Fantasy,Dataset Import,3,3
+Harry Potter and the Half-Blood Prince,J. K. Rowling,9789999900015,Fantasy,Dataset Import,3,3
+Harry Potter and the Deathly Hallows,J. K. Rowling,9789999900016,Fantasy,Dataset Import,3,3
+The Alchemist (O Alquimista),Paulo Coelho,9789999900017,Fantasy,Dataset Import,3,3
+The Catcher in the Rye,J. D. Salinger,9789999900018,Coming-of-age,Dataset Import,3,3
+The Bridges of Madison County,Robert James Waller,9789999900019,Romance,Dataset Import,3,3
+Ben-Hur: A Tale of the Christ,Lew Wallace,9789999900020,Historical fiction,Dataset Import,3,3
+You Can Heal Your Life,Louise Hay,9789999900021,Self-help,Dataset Import,3,3
+One Hundred Years of Solitude (Cien años de soledad),Gabriel García Márquez,9789999900022,Magic realism,Dataset Import,3,3
+Lolita,Vladimir Nabokov,9789999900023,Novel,Dataset Import,3,3
+Heidi,Johanna Spyri,9789999900024,Children's fiction,Dataset Import,3,3
+The Common Sense Book of Baby and Child Care,Benjamin Spock,9789999900025,Manual,Dataset Import,3,3
+Anne of Green Gables,Lucy Maud Montgomery,9789999900026,Children's novel,Dataset Import,3,3
+Black Beauty,Anna Sewell,9789999900027,Children's literature,Dataset Import,3,3
+The Name of the Rose (Il Nome della Rosa),Umberto Eco,9789999900028,"Historical novel, mystery",Dataset Import,3,3
+The Eagle Has Landed,Jack Higgins,9789999900029,"War, thriller",Dataset Import,3,3
+Watership Down,Richard Adams,9789999900030,Fantasy,Dataset Import,3,3
+The Hite Report,Shere Hite,9789999900031,Sexology,Dataset Import,3,3
+Charlotte's Web,E. B. White; illustrated by Garth Williams,9789999900032,Children's fiction,Dataset Import,3,3
+The Ginger Man,J. P. Donleavy,9789999900033,Novel,Dataset Import,3,3
+The Tale of Peter Rabbit,Beatrix Potter,9789999900034,Children's Literature,Dataset Import,3,3
+Jonathan Livingston Seagull,Richard Bach,9789999900035,"Novella, Self-help",Dataset Import,3,3
+The Very Hungry Caterpillar,Eric Carle,9789999900036,"Children's Literature, picture book",Dataset Import,3,3
+A Message to Garcia,Elbert Hubbard,9789999900037,Essay/Literature,Dataset Import,3,3
+To Kill a Mockingbird,Harper Lee,9789999900038,"Southern Gothic, Bildungsroman",Dataset Import,3,3
+Flowers in the Attic,V. C. Andrews,9789999900039,"Gothic horror, Family saga",Dataset Import,3,3
+Cosmos,Carl Sagan,9789999900040,"Popular science, Anthropology, Astrophysics, Cosmology, Philosophy, History",Dataset Import,3,3
+Sophie's World (Sofies verden),Jostein Gaarder,9789999900041,"Philosophical novel, Young adult",Dataset Import,3,3
+Angels & Demons,Dan Brown,9789999900042,Mystery-thriller,Dataset Import,3,3
+Kane and Abel,Jeffrey Archer,9789999900043,Novel,Dataset Import,3,3
+How the Steel Was Tempered (Как закалялась сталь),Nikolai Ostrovsky,9789999900044,Socialist realist novel,Dataset Import,3,3
+War and Peace (Война и мир),Leo Tolstoy,9789999900045,Historical novel,Dataset Import,3,3
+The Adventures of Pinocchio (Le avventure di Pinocchio),Carlo Collodi,9789999900046,"Fantasy, Children's fiction",Dataset Import,3,3
+The Diary of Anne Frank (Het Achterhuis),Anne Frank,9789999900047,"Historical non-fiction, Autobiography, Memoir, Bildungsroman / Coming of Age, Jewish literature",Dataset Import,3,3
+Your Erroneous Zones,Wayne Dyer,9789999900048,Self-help,Dataset Import,3,3
+The Thorn Birds,Colleen McCullough,9789999900049,Romantic family saga,Dataset Import,3,3
+The Purpose Driven Life,Rick Warren,9789999900050,Christian literature,Dataset Import,3,3
+The Kite Runner,Khaled Hosseini,9789999900051,"Bildungsroman, Historical fiction",Dataset Import,3,3
+Valley of the Dolls,Jacqueline Susann,9789999900052,Novel,Dataset Import,3,3
+Alcoholics Anonymous Big Book,Bill Wilson,9789999900053,Self-help,Dataset Import,3,3
+How to Win Friends and Influence People,Dale Carnegie,9789999900054,Self-help,Dataset Import,3,3
+The Great Gatsby,F. Scott Fitzgerald,9789999900055,"Novel, tragedy",Dataset Import,3,3
+Gone with the Wind,Margaret Mitchell,9789999900056,Historical fiction,Dataset Import,3,3
+Rebecca,Daphne du Maurier,9789999900057,Gothic novel,Dataset Import,3,3
+Nineteen Eighty-Four,George Orwell,9789999900058,"Dystopian, political fiction, social science fiction",Dataset Import,3,3
+The Revolt of Mamie Stover,William Bradford Huie,9789999900059,Fiction,Dataset Import,3,3
+The Girl with the Dragon Tattoo (Män som hatar kvinnor),Stieg Larsson,9789999900060,Fiction,Dataset Import,3,3
+The Lost Symbol,Dan Brown,9789999900061,Fiction,Dataset Import,3,3
+The Hunger Games,Suzanne Collins,9789999900062,Young adult fiction,Dataset Import,3,3
+James and the Giant Peach,Roald Dahl,9789999900063,Children's novel,Dataset Import,3,3
+The Young Guard (Молодая гвардия),Alexander Alexandrovich Fadeyev,9789999900064,Young adult historical novel,Dataset Import,3,3
+Who Moved My Cheese?,Spencer Johnson,9789999900065,"Self-help, motivational, business fable, psychology, leadership, parable",Dataset Import,3,3
+A Brief History of Time,Stephen Hawking,9789999900066,Popular science,Dataset Import,3,3
+Paul et Virginie,Jacques-Henri Bernardin de Saint-Pierre,9789999900067,Novel,Dataset Import,3,3
+Lust for Life,Irving Stone,9789999900068,Biographical novel,Dataset Import,3,3
+The Wind in the Willows,Kenneth Grahame,9789999900069,Children's literature,Dataset Import,3,3
+The 7 Habits of Highly Effective People,Stephen R. Covey,9789999900070,Self-help,Dataset Import,3,3
+Virgin Soil Upturned (Поднятая целина),Mikhail Sholokhov,9789999900071,Novel,Dataset Import,3,3
+The Celestine Prophecy,James Redfield,9789999900072,New-age spiritual novel,Dataset Import,3,3
+The Fault in Our Stars,John Green,9789999900073,Young adult romantic novel,Dataset Import,3,3
+The Girl on the Train,Paula Hawkins,9789999900074,Thriller,Dataset Import,3,3
+The Shack,William P. Young,9789999900075,Novel,Dataset Import,3,3
+Uncle Styopa (Дядя Стёпа),Sergey Mikhalkov,9789999900076,"Children's Literature, picture book",Dataset Import,3,3
+The Godfather,Mario Puzo,9789999900077,Crime novel,Dataset Import,3,3
+Love Story,Erich Segal,9789999900078,Romance novel,Dataset Import,3,3
+Catching Fire,Suzanne Collins,9789999900079,"Young Adult novel, adventure, dystopian, science fiction",Dataset Import,3,3
+Mockingjay,Suzanne Collins,9789999900080,"Young Adult novel, adventure, war, science fiction, action thriller",Dataset Import,3,3
+Kitchen (キッチン),Banana Yoshimoto,9789999900081,Japanese novel,Dataset Import,3,3
+Andromeda Nebula (Туманность Андромеды),Ivan Yefremov,9789999900082,Science fiction novel,Dataset Import,3,3
+Autobiography of a Yogi (योगी कथामृत),Paramahansa Yogananda,9789999900083,Autobiography,Dataset Import,3,3
+Gone Girl,Gillian Flynn,9789999900084,Crime thriller novel,Dataset Import,3,3
+All Quiet on the Western Front (Im Westen nichts Neues),Erich Maria Remarque,9789999900085,War novel,Dataset Import,3,3
+The Bermuda Triangle,Charles Berlitz,9789999900086,,Dataset Import,3,3
+Things Fall Apart ,Chinua Achebe,9789999900087,Novel,Dataset Import,3,3
+Animal Farm ,George Orwell,9789999900088,"Satirical allegorical novella, Political satire, Dystopian Fiction, Roman à clef",Dataset Import,3,3
+Wolf Totem (狼图腾),Jiang Rong,9789999900089,Semi-autobiographical novel,Dataset Import,3,3
+The Happy Hooker: My Own Story,Xaviera Hollander,9789999900090,Memoir,Dataset Import,3,3
+Jaws,Peter Benchley,9789999900091,Thriller,Dataset Import,3,3
+Love You Forever,Robert Munsch,9789999900092,"Children's literature, picture book, fiction",Dataset Import,3,3
+The Women's Room,Marilyn French,9789999900093,Feminist novel,Dataset Import,3,3
+What to Expect When You're Expecting,Arlene Eisenberg and Heidi Murkoff,9789999900094,Pregnancy guide,Dataset Import,3,3
+Adventures of Huckleberry Finn,Mark Twain,9789999900095,"Picaresque novel, Bildungsroman, satire, Robinsonade",Dataset Import,3,3
+"The Secret Diary of Adrian Mole, Aged 13¾",Sue Townsend,9789999900096,Young adult novel,Dataset Import,3,3
+Pride and Prejudice,Jane Austen,9789999900097,"Classic regency novel, romance",Dataset Import,3,3
+Kon-Tiki: Across the Pacific in a Raft (Kon-Tiki ekspedisjonen),Thor Heyerdahl,9789999900098,Travel literature,Dataset Import,3,3
+The Good Soldier Švejk (Osudy dobrého vojáka Švejka za světové války),Jaroslav Hašek,9789999900099,Unfinished satirical dark comedy novel,Dataset Import,3,3
+Where the Wild Things Are,Maurice Sendak,9789999900100,Children's picture book,Dataset Import,3,3
+The Power of Positive Thinking,Norman Vincent Peale,9789999900101,Self-help,Dataset Import,3,3
+The Secret,Rhonda Byrne,9789999900102,Self-help,Dataset Import,3,3
+Fear of Flying,Erica Jong,9789999900103,Romantic novel,Dataset Import,3,3
+Dune,Frank Herbert,9789999900104,Science fiction novel,Dataset Import,3,3
+Charlie and the Chocolate Factory,Roald Dahl,9789999900105,Children's fantasy novel,Dataset Import,3,3
+The Naked Ape,Desmond Morris,9789999900106,"Social Science, Anthropology, Psychology",Dataset Import,3,3
+Where the Crawdads Sing,Delia Owens,9789999900107,Coming-of-age Murder mystery,Dataset Import,3,3
+"Totto-chan, the Little Girl at the Window (窓ぎわのトットちゃん)",Tetsuko Kuroyanagi,9789999900108,Autobiographical novel,Dataset Import,3,3
+Matilda,Roald Dahl,9789999900109,Children's Literature,Dataset Import,3,3
+The Book Thief,Markus Zusak,9789999900110,Young Adult Fiction,Dataset Import,3,3
+The Horse Whisperer,Nicholas Evans,9789999900111,,Dataset Import,3,3
+Goodnight Moon,Margaret Wise Brown,9789999900112,Children's Literature,Dataset Import,3,3
+The Neverending Story (Die unendliche Geschichte),Michael Ende,9789999900113,Children's Literature,Dataset Import,3,3
+All the Light We Cannot See,Anthony Doerr,9789999900114,"Historical fiction, war novel",Dataset Import,3,3
+Fifty Shades of Grey,E. L. James,9789999900115,Erotica,Dataset Import,3,3
+The Outsiders,S. E. Hinton,9789999900116,,Dataset Import,3,3
+Guess How Much I Love You,Sam McBratney,9789999900117,,Dataset Import,3,3
+Shōgun,James Clavell,9789999900118,,Dataset Import,3,3
+The Poky Little Puppy,Janette Sebring Lowrey,9789999900119,,Dataset Import,3,3
+The Pillars of the Earth,Ken Follett,9789999900120,Historical fiction,Dataset Import,3,3
+Perfume (Das Parfum),Patrick Süskind,9789999900121,,Dataset Import,3,3
+The Grapes of Wrath,John Steinbeck,9789999900122,,Dataset Import,3,3
+The Shadow of the Wind (La sombra del viento),Carlos Ruiz Zafón,9789999900123,,Dataset Import,3,3
+Interpreter of Maladies,Jhumpa Lahiri,9789999900124,,Dataset Import,3,3
+Becoming,Michelle Obama,9789999900125,,Dataset Import,3,3
+The Hitchhiker's Guide to the Galaxy,Douglas Adams,9789999900126,Science fiction,Dataset Import,3,3
+Tuesdays with Morrie,Mitch Albom,9789999900127,,Dataset Import,3,3
+God's Little Acre,Erskine Caldwell,9789999900128,,Dataset Import,3,3
+Follow Your Heart (Va' dove ti porta il cuore),Susanna Tamaro,9789999900129,,Dataset Import,3,3
+A Wrinkle in Time,Madeleine L'Engle,9789999900130,,Dataset Import,3,3
+Long Walk to Freedom,Nelson Mandela,9789999900131,,Dataset Import,3,3
+The Old Man and the Sea,Ernest Hemingway,9789999900132,,Dataset Import,3,3
+Life After Life,Raymond Moody,9789999900133,,Dataset Import,3,3
+Peyton Place ,Grace Metalious,9789999900134,,Dataset Import,3,3
+The Giver,Lois Lowry,9789999900135,Dystopian fiction,Dataset Import,3,3
+Me Before You,Jojo Moyes,9789999900136,,Dataset Import,3,3
+Norwegian Wood (ノルウェイの森),Haruki Murakami,9789999900137,,Dataset Import,3,3
+The Plague (La Peste),Albert Camus,9789999900138,,Dataset Import,3,3
+No Longer Human (人間失格),Osamu Dazai,9789999900139,,Dataset Import,3,3
+Man's Search for Meaning (Ein Psychologe erlebt das Konzentrationslager),Viktor Frankl,9789999900140,,Dataset Import,3,3
+The Divine Comedy (La Divina Commedia),Dante Alighieri,9789999900141,,Dataset Import,3,3
+The Prophet,Kahlil Gibran,9789999900142,,Dataset Import,3,3
+The Boy in the Striped Pyjamas,John Boyne,9789999900143,,Dataset Import,3,3
+The Exorcist,William Peter Blatty,9789999900144,Horror,Dataset Import,3,3
+The Gruffalo,Julia Donaldson,9789999900145,,Dataset Import,3,3
+Fifty Shades Darker,E. L. James,9789999900146,Erotica,Dataset Import,3,3
+Tobacco Road,Erskine Caldwell,9789999900147,,Dataset Import,3,3
+"Ronia, the Robber's Daughter",Astrid Lindgren,9789999900148,,Dataset Import,3,3
+The Cat in the Hat,Dr. Seuss,9789999900149,,Dataset Import,3,3
+Diana: Her True Story,Andrew Morton,9789999900150,,Dataset Import,3,3
+The Help,Kathryn Stockett,9789999900151,,Dataset Import,3,3
+Catch-22,Joseph Heller,9789999900152,,Dataset Import,3,3
+The Stranger (L'Étranger),Albert Camus,9789999900153,,Dataset Import,3,3
+Eye of the Needle,Ken Follett,9789999900154,,Dataset Import,3,3
+The Lovely Bones,Alice Sebold,9789999900155,,Dataset Import,3,3
+Wild Swans,Jung Chang,9789999900156,,Dataset Import,3,3
+Santa Evita,Tomás Eloy Martínez,9789999900157,,Dataset Import,3,3
+Night (Un di Velt Hot Geshvign),Elie Wiesel,9789999900158,,Dataset Import,3,3
+Confucius from the Heart (于丹《论语》心得),Yu Dan,9789999900159,,Dataset Import,3,3
+The Total Woman,Marabel Morgan,9789999900160,,Dataset Import,3,3
+Knowledge-value Revolution (知価革命),Taichi Sakaiya,9789999900161,,Dataset Import,3,3
+Problems in China's Socialist Economy (中国社会主义经济问题研究),Xue Muqiao,9789999900162,,Dataset Import,3,3
+What Color Is Your Parachute?,Richard Nelson Bolles,9789999900163,,Dataset Import,3,3
+The Dukan Diet,Pierre Dukan,9789999900164,,Dataset Import,3,3
+The Joy of Sex,Alex Comfort,9789999900165,,Dataset Import,3,3
+The Gospel According to Peanuts,Robert L. Short,9789999900166,,Dataset Import,3,3
+The Subtle Art of Not Giving a Fuck,Mark Manson,9789999900167,,Dataset Import,3,3
+Life of Pi,Yann Martel,9789999900168,,Dataset Import,3,3
+The Front Runner,Patricia Nell Warren,9789999900169,,Dataset Import,3,3
+The Goal,Eliyahu M. Goldratt,9789999900170,,Dataset Import,3,3
+Fahrenheit 451,Ray Bradbury,9789999900171,,Dataset Import,3,3
+Angela's Ashes,Frank McCourt,9789999900172,,Dataset Import,3,3
+The Story of My Experiments with Truth (સત્યના પ્રયોગો અથવા આત્મકથા),Mohandas Karamchand Gandhi,9789999900173,,Dataset Import,3,3
+Bridget Jones's Diary,Helen Fielding,9789999900174,,Dataset Import,3,3

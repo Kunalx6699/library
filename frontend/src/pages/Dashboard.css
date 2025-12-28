@@ -1,0 +1,48 @@
+.dashboard-page {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.dashboard-page h2 {
+  margin-bottom: 25px;
+}
+
+/* Grid instead of flex */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* Cards */
+.stat-card {
+  background: linear-gradient(180deg, #0b1220, #05080f);
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 22px;
+  text-align: center;
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.03);
+}
+
+.stat-title {
+  color: #9ca3af;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.stat-value {
+  font-size: 34px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Overdue highlight */
+.stat-card.danger .stat-value {
+  color: #ff5c5c;
+}
+
+/* Error */
+.error {
+  color: #ff6b6b;
+  margin-bottom: 15px;
+}

@@ -1,0 +1,81 @@
+.profile-page {
+  max-width: 600px;
+  margin: 30px auto;
+  color: #ffffff;
+}
+
+.profile-page h2 {
+  margin-bottom: 20px;
+}
+
+.profile-card {
+  background: #1e1e1e;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.profile-card h3 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #eaeaea;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #cfcfcf;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 14px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #121212;
+  color: #ffffff;
+}
+
+input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+input:focus {
+  border-color: #4f9cff;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  background: #4f9cff;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3b86e0;
+}
+
+button.secondary {
+  background: #444;
+}
+
+button.secondary:hover {
+  background: #555;
+}
+
+.success {
+  color: #4caf50;
+  margin-bottom: 15px;
+}
+
+.error {
+  color: #ff6b6b;
+  margin-bottom: 15px;
+}
